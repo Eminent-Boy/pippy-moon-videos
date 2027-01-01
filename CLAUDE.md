@@ -9,7 +9,9 @@ This repository is PUBLIC: never put emails, private details, keys or anything a
 4. `bash kit/build.sh stories/<folder> audio` makes voices and timing (`build/tl.json`).
 5. `bash kit/build.sh stories/<folder> preview`, then LOOK at `build/sheet.jpg` and `build/s_thumb.jpg`. Fix overlaps, cut-off characters, covered faces, captions touching characters, empty scenes, stray pieces. Also render stills at key moments: `node kit/render.js stories/<folder> still 12.5 20`. Repeat until clean.
 6. `bash kit/build.sh stories/<folder> video` renders and runs `kit/check.py`. It must say CHECKS PASSED.
-7. Update the log in `STORIES.md`, commit to `main`, push, then `bash kit/publish.sh stories/<folder>`. It prints the download links.
+7. `python3 kit/details.py stories/<folder>` writes the text to copy. Full stories: put chapters (from `build/tl.json`, first one 0:00) in the description.
+8. Update the log in `STORIES.md` (and remove the used idea), commit only source files to `main` and push. Videos are not committed: GitHub releases are not available to these sessions.
+9. Send `build/video.mp4`, `build/thumbnail.jpg` and `build/subtitles.srt` to the owner with SendUserFile. The owner uploads by hand.
 
 ## Format
 - `short`: 1080x1920, 20-45 s, one scene, one simple idea. `scene.js` uses `viewV()` first and `frameV()` last; visible world is x 656..1264, y 0..1080. Keep the bottom 100 and right edge free of text.
