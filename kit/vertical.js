@@ -1,0 +1,6 @@
+// Vertical (Short) helpers. Scenes draw in a 607x1080 window of the 1920x1080 world: x 656..1264, y 0..1080.
+const K=1920/1080,X0=656,COL=['#ef6f62','#f7c95a','#5cc4a8','#5aa9dc','#ef6f86','#b79af0'];
+const NF=(()=>{const p=new Path2D();p.rect(-60,-60,1200,2040);const q=[[90,40],[420,30],[800,44],[1000,34],[1046,130],[1036,560],[1050,1000],[1040,1500],[1048,1790],[960,1884],[600,1872],[240,1888],[70,1860],[34,1740],[44,1200],[30,700],[42,170]].reverse();q.forEach((a,i)=>p[i?'lineTo':'moveTo'](...a));p.closePath();return p})();
+function burst(x,y,t,R,k){if(t<0||t>2)return;const o=E(t/.7),fd=cl((2-t)/.8);c.globalAlpha=fd;for(let r=0;r<2;r++)for(let i=0;i<12;i++){const a=i*PI/6+r*.26,d=R*(r?.55:1)*o;at(x+cos(a)*d,y+sin(a)*d+t*t*12,1,()=>paper(`M${-R*.2*o} 0 Q0 ${-R*.075} ${R*.12} 0 Q0 ${R*.075} ${-R*.2*o} 0Z`,COL[(k+r)%6],EDGE,6),a)}at(x,y,.32*o*R/150,()=>{starP(80,.5);c.fillStyle='#fdf3d0';c.fill()},t);c.globalAlpha=1}
+function viewV(){c.setTransform(1,0,0,1,0,0);c.fillStyle='#14375c';c.fillRect(0,0,1080,1920);c.setTransform(K,0,0,K,-X0*K,0)}
+function frameV(){c.setTransform(1,0,0,1,0,0);c.fillStyle=GR;c.fillRect(0,0,1080,1920);shOn(34,8,.6);c.fillStyle='#14375c';c.fill(NF,'evenodd');shOff();c.strokeStyle='rgba(200,225,245,.45)';c.lineWidth=2.5;c.stroke(NF)}

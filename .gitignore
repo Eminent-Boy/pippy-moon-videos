@@ -1,0 +1,4 @@
+kit/venv/
+kit/models/
+stories/*/build/
+__pycache__/

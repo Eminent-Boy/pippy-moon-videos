@@ -1,0 +1,256 @@
+{
+ "format": "short",
+ "bpm": 112,
+ "bubbles": false,
+ "scenes": [
+  {
+   "pre": 0.5,
+   "post": 2.6,
+   "lines": [
+    [
+     "n",
+     "Hooray! A brand new year is here!",
+     0.35
+    ],
+    [
+     "p",
+     "Shh! Something special is coming!",
+     0.45
+    ],
+    [
+     "n",
+     "Count down with Pippy!",
+     0.5
+    ],
+    [
+     "p",
+     "Five!",
+     0.6
+    ],
+    [
+     "p",
+     "Four!",
+     0.6
+    ],
+    [
+     "p",
+     "Three!",
+     0.6
+    ],
+    [
+     "p",
+     "Two!",
+     0.6
+    ],
+    [
+     "p",
+     "One!",
+     0.6
+    ],
+    [
+     "p",
+     "Happy New Year!",
+     1.3
+    ],
+    [
+     "n",
+     "Happy New Year, from Pippy, Twinkle, Bo, and all their friends!",
+     0.6
+    ],
+    [
+     "n",
+     "May your new year be full of stories, hugs, and stars.",
+     0.6
+    ],
+    [
+     "p",
+     "Bye bye, friend! See you soon!",
+     0.3
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "scene": 0,
+   "line": 0,
+   "at": "s",
+   "offset": -0.3,
+   "type": "twinkle"
+  },
+  {
+   "scene": 0,
+   "line": 3,
+   "at": "s",
+   "offset": 0,
+   "type": "pop",
+   "pitch": 570
+  },
+  {
+   "scene": 0,
+   "line": 4,
+   "at": "s",
+   "offset": 0,
+   "type": "pop",
+   "pitch": 660
+  },
+  {
+   "scene": 0,
+   "line": 5,
+   "at": "s",
+   "offset": 0,
+   "type": "pop",
+   "pitch": 750
+  },
+  {
+   "scene": 0,
+   "line": 6,
+   "at": "s",
+   "offset": 0,
+   "type": "pop",
+   "pitch": 840
+  },
+  {
+   "scene": 0,
+   "line": 7,
+   "at": "s",
+   "offset": 0,
+   "type": "pop",
+   "pitch": 930
+  },
+  {
+   "scene": 0,
+   "line": 3,
+   "at": "s",
+   "offset": 0,
+   "type": "bell",
+   "note": 73
+  },
+  {
+   "scene": 0,
+   "line": 4,
+   "at": "s",
+   "offset": 0,
+   "type": "bell",
+   "note": 75
+  },
+  {
+   "scene": 0,
+   "line": 5,
+   "at": "s",
+   "offset": 0,
+   "type": "bell",
+   "note": 77
+  },
+  {
+   "scene": 0,
+   "line": 6,
+   "at": "s",
+   "offset": 0,
+   "type": "bell",
+   "note": 79
+  },
+  {
+   "scene": 0,
+   "line": 7,
+   "at": "s",
+   "offset": 0,
+   "type": "bell",
+   "note": 81
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": -0.1,
+   "type": "spout"
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 0,
+   "type": "rise"
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 0.0,
+   "type": "firework",
+   "gain": 1
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 1.5,
+   "type": "firework",
+   "gain": 1
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 3.0,
+   "type": "firework",
+   "gain": 1
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 4.5,
+   "type": "firework",
+   "gain": 0.45
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 6.0,
+   "type": "firework",
+   "gain": 0.45
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 7.5,
+   "type": "firework",
+   "gain": 0.45
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 9.0,
+   "type": "firework",
+   "gain": 0.45
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 10.5,
+   "type": "firework",
+   "gain": 0.45
+  },
+  {
+   "scene": 0,
+   "line": 8,
+   "at": "s",
+   "offset": 12.0,
+   "type": "firework",
+   "gain": 0.45
+  }
+ ],
+ "title": "Happy New Year 2027! 🎉 Countdown with Pippy for Kids #shorts",
+ "description": "5, 4, 3, 2, 1... Happy New Year! 🎆 Count down with Pippy, Bo, Twinkle and all their paper friends.\n\nMay your new year be full of stories, hugs and stars! ⭐\n\nTiny stories and poems made of paper! 💛 Subscribe for more stories with Pippy and friends.\n\n#HappyNewYear #NewYearCountdown #PippyMoon",
+ "tags": [
+  "happy new year for kids",
+  "new year countdown",
+  "pippy moon",
+  "2027"
+ ]
+}
